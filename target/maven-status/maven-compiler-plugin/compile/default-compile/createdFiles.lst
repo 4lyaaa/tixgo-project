@@ -1,0 +1,8 @@
+com\tixgo\controller\LoginController.class
+com\tixgo\util\Navigator.class
+com\tixgo\controller\LandingController.class
+com\tixgo\util\AlertUtil.class
+module-info.class
+com\tixgo\controller\DashboardController.class
+com\tixgo\context\AppContext.class
+com\tixgo\MainApp.class

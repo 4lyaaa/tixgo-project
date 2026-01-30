@@ -1,0 +1,36 @@
+.landing-root {
+    /* Pastikan path gambar benar sesuai struktur folder resources */
+    -fx-background-image: url("../images/background_kereta.png");
+    -fx-background-size: cover;
+    -fx-background-position: center;
+    -fx-background-repeat: no-repeat;
+}
+
+/* Layer transparan agar teks mudah dibaca di atas gambar terang/rame */
+.overlay {
+    -fx-background-color: rgba(0, 0, 0, 0.5); /* Hitam transparan 50% */
+}
+
+.title-text {
+    -fx-text-fill: white;
+    -fx-font-size: 40px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 10, 0, 0, 2);
+}
+
+.subtitle-text {
+    -fx-text-fill: #ecf0f1;
+    -fx-font-size: 16px;
+}
+
+.btn-masuk {
+    -fx-background-color: #2ecc71;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-background-radius: 20;
+}
+
+.btn-masuk:hover {
+    -fx-background-color: #27ae60;
+}

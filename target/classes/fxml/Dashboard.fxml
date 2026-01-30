@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="20.0" prefHeight="400.0" prefWidth="600.0" 
+      xmlns:fx="http://javafx.com/fxml/1" 
+      fx:controller="com.tixgo.controller.DashboardController">
+    
+    <children>
+        <Label text="Selamat Datang di Dashboard TixGo!" 
+               style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+        
+        <Label text="Integrasi UI ke Backend Berhasil 100%" 
+               style="-fx-font-size: 14px; -fx-text-fill: #27ae60;"/>
+        
+        <Button text="Keluar / Logout" onAction="#handleLogout"
+                style="-fx-background-color: #f44336; -fx-text-fill: white; 
+                       -fx-cursor: hand; -fx-padding: 10 20; -fx-background-radius: 5;"/>
+    </children>
+</VBox>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane stylesheets="@../css/style.css" styleClass="landing-root" 
+           prefHeight="400.0" prefWidth="600.0" 
+           xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" 
+           fx:controller="com.tixgo.controller.LandingController">
+    
+    <VBox alignment="CENTER" spacing="30.0" styleClass="overlay">
+        <children>
+            <Label text="TixGo - Tiket Kereta Api" 
+                   styleClass="title-text"
+                   style="-fx-font-size: 32px; -fx-font-weight: bold; -fx-text-fill: white;"/>
+            
+            <Label text="Selamat datang di sistem pemesanan tiket kereta api modern." 
+                   styleClass="subtitle-text"
+                   style="-fx-font-size: 14px; -fx-text-fill: #ecf0f1;"/>
+            
+            <Button text="Masuk ke Aplikasi" onAction="#handleGoToLogin" 
+                    styleClass="btn-masuk" 
+                    style="-fx-background-color: #2196F3; -fx-text-fill: white; 
+                           -fx-padding: 10 30; -fx-font-size: 16px; -fx-background-radius: 5; -fx-cursor: hand;"/>
+        </children>
+    </VBox>
+</StackPane>
